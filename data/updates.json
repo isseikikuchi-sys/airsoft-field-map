@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-31T01:49:45.757Z",
+  "last_updated": "2027-01-01T01:59:16.417Z",
   "updates": {
     "asobiba-akihabara": {
       "field_id": "asobiba-akihabara",
-      "fetched_at": "2026-12-31T01:49:21.260Z",
+      "fetched_at": "2027-01-01T01:58:52.899Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -12,74 +12,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.8,
-          "tmin": 2.7,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 14.3,
-          "tmin": 1.7,
-          "precip_prob": 55,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 14.4,
+          "tmin": 1.9,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 9.2,
-          "tmin": 1.3,
+          "tmax": 9.3,
+          "tmin": 1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.9,
-          "tmin": -1.7,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 8.2,
+          "tmin": 1.8,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.1,
-          "tmin": -1.4,
+          "tmax": 8.2,
+          "tmin": -1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.9,
-          "tmin": -1,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 8.1,
+          "tmin": -0.9,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8,
-          "tmin": -1.3,
+          "tmax": 6,
+          "tmin": -1.9,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.8,
+          "tmin": -1.6,
           "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 6.2,
-          "tmin": -1.3,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -0.9,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "asobiba-ikebukuro": {
       "field_id": "asobiba-ikebukuro",
-      "fetched_at": "2026-12-31T01:49:21.284Z",
+      "fetched_at": "2027-01-01T01:58:52.924Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -88,74 +88,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.4,
-          "tmin": 2.3,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.9,
-          "tmin": 1,
-          "precip_prob": 55,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 14.5,
+          "tmin": 1.4,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.9,
-          "tmin": 0.3,
+          "tmax": 9.1,
+          "tmin": -0.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.8,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 8.1,
+          "tmin": 0.6,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.9,
-          "tmin": -1.6,
+          "tmax": 8,
+          "tmin": -1.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.7,
-          "tmin": -1.1,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 7.9,
+          "tmin": -1,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.9,
-          "tmin": -1.5,
+          "tmax": 5.9,
+          "tmin": -2,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.7,
+          "tmin": -1.7,
           "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 6,
-          "tmin": -1.4,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "date": "2027-01-08",
+          "tmax": 6.4,
+          "tmin": -1.1,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "bravepoint-ikebukuro": {
       "field_id": "bravepoint-ikebukuro",
-      "fetched_at": "2026-12-31T01:49:21.285Z",
+      "fetched_at": "2027-01-01T01:58:52.925Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -164,74 +164,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.4,
-          "tmin": 2.3,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.9,
-          "tmin": 1,
-          "precip_prob": 55,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 14.5,
+          "tmin": 1.4,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.9,
-          "tmin": 0.3,
+          "tmax": 9.1,
+          "tmin": -0.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.8,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 8.1,
+          "tmin": 0.6,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.9,
-          "tmin": -1.6,
+          "tmax": 8,
+          "tmin": -1.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.7,
-          "tmin": -1.1,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 7.9,
+          "tmin": -1,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.9,
-          "tmin": -1.5,
+          "tmax": 5.9,
+          "tmin": -2,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.7,
+          "tmin": -1.7,
           "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 6,
-          "tmin": -1.4,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "date": "2027-01-08",
+          "tmax": 6.4,
+          "tmin": -1.1,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "brickfield-tokyo": {
       "field_id": "brickfield-tokyo",
-      "fetched_at": "2026-12-31T01:49:21.286Z",
+      "fetched_at": "2027-01-01T01:58:52.926Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -240,74 +240,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.2,
-          "tmin": 2.1,
-          "precip_prob": 59,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.8,
-          "tmin": 0.8,
-          "precip_prob": 31,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 14.6,
+          "tmin": 1.2,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 9.1,
-          "tmin": 0,
+          "tmax": 9,
+          "tmin": -0.5,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6,
-          "tmin": -2.8,
+          "tmax": 8.1,
+          "tmin": 0.3,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.6,
-          "tmin": -1.5,
+          "tmax": 7.8,
+          "tmin": -0.7,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 7.7,
-          "tmin": -1,
-          "precip_prob": 2,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-06",
-          "tmax": 6.7,
-          "tmin": -1.6,
-          "precip_prob": 6,
+          "date": "2027-01-05",
+          "tmax": 7.5,
+          "tmin": -1.3,
+          "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.8,
-          "tmin": -1.6,
-          "precip_prob": 3,
+          "date": "2027-01-06",
+          "tmax": 4.8,
+          "tmin": -2.2,
+          "precip_prob": 2,
           "weather_code": 3,
           "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7,
+          "tmin": -2.1,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -0.5,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "splash-shinkiba": {
       "field_id": "splash-shinkiba",
-      "fetched_at": "2026-12-31T01:49:21.632Z",
+      "fetched_at": "2027-01-01T01:58:53.310Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -316,74 +316,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 9,
-          "tmin": 3.7,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
           "tmax": 14.4,
-          "tmin": 3,
-          "precip_prob": 55,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmin": 2.9,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 9.6,
-          "tmin": 2.9,
+          "tmax": 9.4,
+          "tmin": 2.6,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.2,
+          "tmax": 8.3,
+          "tmin": 3.9,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.1,
+          "tmin": -0.3,
+          "precip_prob": 0,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 8.1,
           "tmin": -0.3,
           "precip_prob": 0,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
-          "date": "2027-01-04",
-          "tmax": 8.1,
-          "tmin": -0.8,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 9.2,
-          "tmin": -0.7,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": 8.1,
-          "tmin": -0.7,
-          "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 6.6,
+          "tmin": -1.3,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -0.5,
+          "tmax": 8.5,
+          "tmin": -0.8,
           "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.6,
+          "tmin": -0.2,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "novarena": {
       "field_id": "novarena",
-      "fetched_at": "2026-12-31T01:49:21.632Z",
+      "fetched_at": "2027-01-01T01:58:53.311Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -392,74 +392,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.4,
-          "tmin": 2.3,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 14,
-          "tmin": 1.1,
-          "precip_prob": 55,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 14.6,
+          "tmin": 1.5,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 9,
-          "tmin": 0.4,
+          "tmax": 9.1,
+          "tmin": -0.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.8,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 8.1,
+          "tmin": 0.7,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.5,
+          "tmax": 8.1,
+          "tmin": -1.1,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -1.1,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 8,
+          "tmin": -1,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.9,
-          "tmin": -1.4,
+          "tmax": 5.9,
+          "tmin": -2,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.7,
+          "tmin": -1.7,
           "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 6.1,
-          "tmin": -1.4,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "date": "2027-01-08",
+          "tmax": 6.4,
+          "tmin": -1,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "savage-shinkiba": {
       "field_id": "savage-shinkiba",
-      "fetched_at": "2026-12-31T01:49:21.671Z",
+      "fetched_at": "2027-01-01T01:58:53.358Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -468,40 +468,108 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 9,
-          "tmin": 3.7,
-          "precip_prob": 71,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
           "tmax": 14.4,
-          "tmin": 3,
-          "precip_prob": 55,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmin": 2.9,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 9.6,
-          "tmin": 2.9,
+          "tmax": 9.4,
+          "tmin": 2.6,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.2,
+          "tmax": 8.3,
+          "tmin": 3.9,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.1,
+          "tmin": -0.3,
+          "precip_prob": 0,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 8.1,
           "tmin": -0.3,
           "precip_prob": 0,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
-          "date": "2027-01-04",
+          "date": "2027-01-06",
+          "tmax": 6.6,
+          "tmin": -1.3,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.5,
+          "tmin": -0.8,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.6,
+          "tmin": -0.2,
+          "precip_prob": 3,
+          "weather_code": 1,
+          "summary": "晴"
+        }
+      ]
+    },
+    "seals-machida": {
+      "field_id": "seals-machida",
+      "fetched_at": "2027-01-01T01:58:53.451Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14,
+          "tmin": 0.6,
+          "precip_prob": 100,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.7,
+          "tmin": -0.2,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
           "tmax": 8.1,
+          "tmin": 0.1,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 7.9,
           "tmin": -0.8,
           "precip_prob": 0,
           "weather_code": 1,
@@ -509,109 +577,41 @@
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.2,
-          "tmin": -0.7,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 8.1,
-          "tmin": -0.7,
-          "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -0.5,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
-        }
-      ]
-    },
-    "seals-machida": {
-      "field_id": "seals-machida",
-      "fetched_at": "2026-12-31T01:49:21.701Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 8,
-          "tmin": 2.3,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.8,
-          "tmin": 1.5,
-          "precip_prob": 41,
-          "weather_code": 55,
-          "summary": "強霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.6,
-          "tmin": 0.4,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.2,
-          "tmin": -1.4,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.1,
-          "tmin": -0.6,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 9.3,
-          "tmin": -0.5,
+          "tmax": 7.7,
+          "tmin": -1.3,
           "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.5,
-          "tmin": -0.7,
-          "precip_prob": 2,
+          "tmax": 5.7,
+          "tmin": -0.9,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 9.7,
+          "tmin": -0.4,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.8,
-          "tmin": -1.1,
+          "date": "2027-01-08",
+          "tmax": 6.9,
+          "tmin": -0.8,
           "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
+          "weather_code": 2,
+          "summary": "薄曇"
         }
       ]
     },
     "headshot-sagamiko": {
       "field_id": "headshot-sagamiko",
-      "fetched_at": "2026-12-31T01:49:21.828Z",
+      "fetched_at": "2027-01-01T01:58:53.503Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -620,66 +620,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -687,7 +687,7 @@
     },
     "desert-union": {
       "field_id": "desert-union",
-      "fetched_at": "2026-12-31T01:49:21.947Z",
+      "fetched_at": "2027-01-01T01:58:53.550Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -696,66 +696,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -763,7 +763,7 @@
     },
     "sgf-union": {
       "field_id": "sgf-union",
-      "fetched_at": "2026-12-31T01:49:22.032Z",
+      "fetched_at": "2027-01-01T01:58:53.587Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -772,66 +772,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -839,7 +839,7 @@
     },
     "hooah": {
       "field_id": "hooah",
-      "fetched_at": "2026-12-31T01:49:22.093Z",
+      "fetched_at": "2027-01-01T01:58:53.632Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -848,66 +848,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -915,7 +915,7 @@
     },
     "no9": {
       "field_id": "no9",
-      "fetched_at": "2026-12-31T01:49:22.099Z",
+      "fetched_at": "2027-01-01T01:58:53.680Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -924,65 +924,65 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.6,
-          "tmin": 3.2,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13,
-          "tmin": 3.7,
-          "precip_prob": 41,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 15.3,
+          "tmin": 2.4,
+          "precip_prob": 100,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.9,
-          "tmin": 2.5,
+          "tmax": 8,
+          "tmin": 2.1,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.7,
-          "tmin": 0.3,
+          "tmax": 8.1,
+          "tmin": 3.5,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.4,
+          "tmin": -0.4,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-04",
-          "tmax": 8.3,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
           "date": "2027-01-05",
-          "tmax": 9,
-          "tmin": -0.5,
+          "tmax": 7.7,
+          "tmin": 0.1,
           "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.1,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 6.3,
+          "tmin": -1.3,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 5.9,
-          "tmin": 0.1,
+          "tmax": 9.7,
+          "tmin": -0.2,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.9,
+          "tmin": -0.2,
           "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
@@ -991,7 +991,7 @@
     },
     "camp-desert": {
       "field_id": "camp-desert",
-      "fetched_at": "2026-12-31T01:49:22.329Z",
+      "fetched_at": "2027-01-01T01:58:53.708Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1000,66 +1000,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -1067,7 +1067,7 @@
     },
     "sg-block": {
       "field_id": "sg-block",
-      "fetched_at": "2026-12-31T01:49:22.448Z",
+      "fetched_at": "2027-01-01T01:58:53.747Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1076,65 +1076,65 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.6,
-          "tmin": 3.2,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13,
-          "tmin": 3.7,
-          "precip_prob": 41,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 15.3,
+          "tmin": 2.4,
+          "precip_prob": 100,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.9,
-          "tmin": 2.5,
+          "tmax": 8,
+          "tmin": 2.1,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.7,
-          "tmin": 0.3,
+          "tmax": 8.1,
+          "tmin": 3.5,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.4,
+          "tmin": -0.4,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-04",
-          "tmax": 8.3,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
           "date": "2027-01-05",
-          "tmax": 9,
-          "tmin": -0.5,
+          "tmax": 7.7,
+          "tmin": 0.1,
           "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.1,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 6.3,
+          "tmin": -1.3,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 5.9,
-          "tmin": 0.1,
+          "tmax": 9.7,
+          "tmin": -0.2,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.9,
+          "tmin": -0.2,
           "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
@@ -1143,7 +1143,7 @@
     },
     "outback-atsugi": {
       "field_id": "outback-atsugi",
-      "fetched_at": "2026-12-31T01:49:22.481Z",
+      "fetched_at": "2027-01-01T01:58:53.882Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1152,74 +1152,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.4,
-          "tmin": 3.5,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.5,
-          "tmin": 2.9,
-          "precip_prob": 49,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 15,
+          "tmin": 1.6,
+          "precip_prob": 100,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.5,
-          "tmin": 0.8,
-          "precip_prob": 12,
+          "tmax": 9.1,
+          "tmin": 0.3,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.7,
-          "tmin": -1.2,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.8,
+          "tmin": 1.1,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.3,
-          "tmin": 0.2,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 8.1,
+          "tmin": -0.6,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.6,
-          "tmin": -0.1,
-          "precip_prob": 1,
+          "tmax": 8.6,
+          "tmin": -2.6,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9,
-          "tmin": -1.6,
-          "precip_prob": 9,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 5.7,
+          "tmin": -0.1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.1,
-          "tmin": -1.6,
-          "precip_prob": 14,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 9.7,
+          "tmin": -1,
+          "precip_prob": 9,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.8,
+          "tmin": -0.8,
+          "precip_prob": 9,
+          "weather_code": 85,
+          "summary": "にわか雪"
         }
       ]
     },
     "bush": {
       "field_id": "bush",
-      "fetched_at": "2026-12-31T01:49:22.597Z",
+      "fetched_at": "2027-01-01T01:58:53.969Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1228,66 +1228,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.7,
-          "tmin": 2.1,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 0.8,
-          "precip_prob": 49,
-          "weather_code": 53,
+          "tmax": 14.2,
+          "tmin": -0.3,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": -1.3,
-          "precip_prob": 12,
+          "tmax": 8.4,
+          "tmin": -1.9,
+          "precip_prob": 33,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.7,
-          "precip_prob": 6,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 7.8,
+          "tmin": -0.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": -1.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.8,
+          "tmin": -1.2,
+          "precip_prob": 1,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -0.4,
-          "precip_prob": 1,
+          "tmax": 7.6,
+          "tmin": -0.7,
+          "precip_prob": 4,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.2,
-          "tmin": -0.7,
+          "tmax": 5.4,
+          "tmin": -1,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.9,
+          "tmin": -0.2,
           "precip_prob": 9,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -2.2,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.3,
+          "tmin": -1.9,
+          "precip_prob": 9,
           "weather_code": 3,
           "summary": "曇り"
         }
@@ -1295,7 +1295,7 @@
     },
     "vfc-field": {
       "field_id": "vfc-field",
-      "fetched_at": "2026-12-31T01:49:22.649Z",
+      "fetched_at": "2027-01-01T01:58:53.996Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1304,556 +1304,16 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.5,
-          "tmin": 1.3,
-          "precip_prob": 41,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 14,
-          "tmin": -1.1,
-          "precip_prob": 34,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.6,
-          "tmin": -3.1,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.6,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 7.3,
-          "tmin": -1.5,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 7.9,
+          "tmax": 14.8,
           "tmin": -0.4,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.1,
-          "tmin": -1.4,
-          "precip_prob": 14,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -3.6,
-          "precip_prob": 11,
-          "weather_code": 3,
-          "summary": "曇り"
-        }
-      ]
-    },
-    "sgf-desert-saitama": {
-      "field_id": "sgf-desert-saitama",
-      "fetched_at": "2026-12-31T01:49:22.662Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 8.1,
-          "tmin": 0.8,
-          "precip_prob": 21,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.8,
-          "tmin": -0.1,
-          "precip_prob": 31,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8,
-          "tmin": -3.5,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.9,
-          "tmin": -2.2,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.4,
-          "tmin": -2,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 8.9,
-          "tmin": -1.9,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.8,
-          "tmin": -2.8,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -2.4,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "ops-saitama": {
-      "field_id": "ops-saitama",
-      "fetched_at": "2026-12-31T01:49:22.793Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 8.1,
-          "tmin": 0.8,
-          "precip_prob": 21,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.8,
-          "tmin": -0.1,
-          "precip_prob": 31,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8,
-          "tmin": -3.5,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.9,
-          "tmin": -2.2,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.4,
-          "tmin": -2,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 8.9,
-          "tmin": -1.9,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.8,
-          "tmin": -2.8,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -2.4,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "sgf-nap": {
-      "field_id": "sgf-nap",
-      "fetched_at": "2026-12-31T01:49:22.823Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 7.9,
-          "tmin": 1.3,
-          "precip_prob": 18,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 14.2,
-          "tmin": -0.4,
-          "precip_prob": 25,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.3,
-          "tmin": -2.3,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.6,
-          "tmin": -2.5,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.1,
-          "tmin": -2.3,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 8.6,
-          "tmin": -2.2,
-          "precip_prob": 2,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.5,
-          "tmin": -3.1,
-          "precip_prob": 16,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.1,
-          "tmin": -2.7,
-          "precip_prob": 13,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "bbjack": {
-      "field_id": "bbjack",
-      "fetched_at": "2026-12-31T01:49:22.864Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 7.5,
-          "tmin": 1.3,
-          "precip_prob": 41,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 14,
-          "tmin": -1.1,
-          "precip_prob": 34,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.6,
-          "tmin": -3.1,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.6,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 7.3,
-          "tmin": -1.5,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 7.9,
-          "tmin": -0.4,
-          "precip_prob": 4,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.1,
-          "tmin": -1.4,
-          "precip_prob": 14,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -3.6,
-          "precip_prob": 11,
-          "weather_code": 3,
-          "summary": "曇り"
-        }
-      ]
-    },
-    "mars-tokigawa": {
-      "field_id": "mars-tokigawa",
-      "fetched_at": "2026-12-31T01:49:22.976Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 8.1,
-          "tmin": 0.8,
-          "precip_prob": 21,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.8,
-          "tmin": -0.1,
-          "precip_prob": 31,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8,
-          "tmin": -3.5,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.9,
-          "tmin": -2.2,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.4,
-          "tmin": -2,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 8.9,
-          "tmin": -1.9,
-          "precip_prob": 0,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.8,
-          "tmin": -2.8,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -2.4,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "bigtec": {
-      "field_id": "bigtec",
-      "fetched_at": "2026-12-31T01:49:23.014Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 7.5,
-          "tmin": 1,
-          "precip_prob": 59,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.9,
-          "tmin": -0.4,
-          "precip_prob": 31,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.6,
-          "tmin": -3,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 6.8,
-          "tmin": -1.6,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 7.3,
-          "tmin": -1.5,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 7.9,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 7.1,
-          "tmin": -1.4,
-          "precip_prob": 6,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 5.6,
-          "tmin": -3.6,
-          "precip_prob": 3,
-          "weather_code": 3,
-          "summary": "曇り"
-        }
-      ]
-    },
-    "ope0326": {
-      "field_id": "ope0326",
-      "fetched_at": "2026-12-31T01:49:23.142Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 7.3,
-          "tmin": -0.3,
-          "precip_prob": 16,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 11.9,
-          "tmin": -2.4,
-          "precip_prob": 47,
+          "precip_prob": 92,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 6.5,
+          "tmax": 8.5,
           "tmin": -3.1,
           "precip_prob": 0,
           "weather_code": 0,
@@ -1862,48 +1322,56 @@
         {
           "date": "2027-01-03",
           "tmax": 8.1,
-          "tmin": -0.7,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmin": -0.9,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 6.7,
-          "tmin": -0.9,
+          "tmax": 7.2,
+          "tmin": -1.8,
           "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 7.7,
+          "tmax": 7.4,
           "tmin": -1,
-          "precip_prob": 8,
-          "weather_code": 45,
-          "summary": "霧"
+          "precip_prob": 6,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-06",
-          "tmax": 6.4,
-          "tmin": -1.6,
-          "precip_prob": 39,
+          "tmax": 4.1,
+          "tmin": -2.8,
+          "precip_prob": 6,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-07",
-          "tmax": 4.5,
-          "tmin": -4.5,
-          "precip_prob": 25,
+          "tmax": 6.9,
+          "tmin": -2,
+          "precip_prob": 12,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -2.6,
+          "precip_prob": 10,
           "weather_code": 1,
           "summary": "晴"
         }
       ]
     },
-    "sg-ikusa": {
-      "field_id": "sg-ikusa",
-      "fetched_at": "2026-12-31T01:49:23.268Z",
+    "sgf-desert-saitama": {
+      "field_id": "sgf-desert-saitama",
+      "fetched_at": "2027-01-01T01:58:54.052Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1912,66 +1380,598 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.7,
-          "tmin": 5.1,
-          "precip_prob": 94,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.2,
-          "tmin": 4.7,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 14.7,
+          "tmin": 0.3,
+          "precip_prob": 80,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.9,
-          "tmin": 5,
-          "precip_prob": 4,
+          "tmax": 8.5,
+          "tmin": -3.2,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.1,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.3,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9,
+          "tmin": -1.9,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 5,
+          "tmin": -3.1,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.5,
+          "tmin": -2.2,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.8,
+          "tmin": -2.1,
+          "precip_prob": 1,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "ops-saitama": {
+      "field_id": "ops-saitama",
+      "fetched_at": "2027-01-01T01:58:54.076Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.7,
+          "tmin": 0.3,
+          "precip_prob": 80,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.5,
+          "tmin": -3.2,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.1,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.3,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9,
+          "tmin": -1.9,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 5,
+          "tmin": -3.1,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.5,
+          "tmin": -2.2,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.8,
+          "tmin": -2.1,
+          "precip_prob": 1,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "sgf-nap": {
+      "field_id": "sgf-nap",
+      "fetched_at": "2027-01-01T01:58:54.149Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.8,
+          "tmin": -0.2,
+          "precip_prob": 75,
+          "weather_code": 53,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.6,
+          "tmin": -2.5,
+          "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.8,
-          "tmin": 4.1,
+          "tmax": 8,
+          "tmin": -0.3,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8,
+          "tmin": -1.9,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 8.7,
+          "tmin": -2.2,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 4.7,
+          "tmin": -3.4,
+          "precip_prob": 11,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.2,
+          "tmin": -2.5,
+          "precip_prob": 8,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -2.4,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "bbjack": {
+      "field_id": "bbjack",
+      "fetched_at": "2027-01-01T01:58:54.179Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.8,
+          "tmin": -0.4,
+          "precip_prob": 92,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.5,
+          "tmin": -3.1,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.1,
+          "tmin": -0.9,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 7.2,
+          "tmin": -1.8,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 7.4,
+          "tmin": -1,
+          "precip_prob": 6,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 4.1,
+          "tmin": -2.8,
+          "precip_prob": 6,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 6.9,
+          "tmin": -2,
+          "precip_prob": 12,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -2.6,
+          "precip_prob": 10,
+          "weather_code": 1,
+          "summary": "晴"
+        }
+      ]
+    },
+    "mars-tokigawa": {
+      "field_id": "mars-tokigawa",
+      "fetched_at": "2027-01-01T01:58:54.313Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.7,
+          "tmin": 0.3,
+          "precip_prob": 80,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.5,
+          "tmin": -3.2,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.1,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.3,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9,
+          "tmin": -1.9,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 5,
+          "tmin": -3.1,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.5,
+          "tmin": -2.2,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.8,
+          "tmin": -2.1,
+          "precip_prob": 1,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "bigtec": {
+      "field_id": "bigtec",
+      "fetched_at": "2027-01-01T01:58:54.321Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.8,
+          "tmin": -0.3,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.6,
+          "tmin": -2.8,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.1,
+          "tmin": -1.4,
           "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.8,
+          "tmax": 7.2,
+          "tmin": -1.8,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 7.4,
+          "tmin": -1,
+          "precip_prob": 0,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 4.1,
+          "tmin": -2.8,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 6.9,
+          "tmin": -2,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.5,
+          "tmin": -2.6,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
+        }
+      ]
+    },
+    "ope0326": {
+      "field_id": "ope0326",
+      "fetched_at": "2027-01-01T01:58:54.452Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 12.8,
+          "tmin": -1.5,
+          "precip_prob": 61,
+          "weather_code": 53,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 6.7,
+          "tmin": -2.8,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 6.2,
+          "tmin": -2.8,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 6.6,
+          "tmin": -1.7,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9,
+          "tmin": -0.8,
+          "precip_prob": 6,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 3,
+          "tmin": -2.1,
+          "precip_prob": 33,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 6.4,
+          "tmin": -2.9,
+          "precip_prob": 33,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.1,
+          "tmin": -5.3,
+          "precip_prob": 10,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "sg-ikusa": {
+      "field_id": "sg-ikusa",
+      "fetched_at": "2027-01-01T01:58:54.501Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 14.5,
           "tmin": 3.6,
+          "precip_prob": 100,
+          "weather_code": 53,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 7.9,
+          "tmin": 3.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 8.8,
+          "tmin": 4,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 9.1,
+          "tmin": 3.5,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.8,
-          "tmin": 3.7,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.4,
+          "tmin": 5,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.7,
-          "tmin": 4.6,
-          "precip_prob": 7,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 8,
+          "tmin": 3.5,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 7.8,
-          "tmin": 3.5,
-          "precip_prob": 5,
+          "tmax": 10.2,
+          "tmin": 3.3,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 7.2,
+          "tmin": 3.8,
+          "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -1979,7 +1979,7 @@
     },
     "battle-city-chiba": {
       "field_id": "battle-city-chiba",
-      "fetched_at": "2026-12-31T01:49:23.401Z",
+      "fetched_at": "2027-01-01T01:58:54.508Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -1988,74 +1988,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.6,
-          "tmin": 5.6,
-          "precip_prob": 94,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.5,
-          "tmin": 4.9,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 14.7,
+          "tmin": 3.8,
+          "precip_prob": 100,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.2,
-          "tmin": 5.3,
-          "precip_prob": 4,
+          "tmax": 8.1,
+          "tmin": 3.9,
+          "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.8,
-          "tmin": 2.3,
+          "tmax": 8.3,
+          "tmin": 5.4,
           "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 9,
+          "tmin": 0.2,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9.9,
+          "tmin": 2,
+          "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-04",
-          "tmax": 8.8,
-          "tmin": 0.7,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 10.2,
-          "tmin": 0.1,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": 9.7,
-          "tmin": 1.7,
-          "precip_prob": 7,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.3,
+          "tmin": 0.6,
+          "precip_prob": 2,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-07",
-          "tmax": 7.3,
-          "tmin": 1.2,
-          "precip_prob": 5,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 10.3,
+          "tmin": -0.4,
+          "precip_prob": 4,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 7,
+          "tmin": 1,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "hound": {
       "field_id": "hound",
-      "fetched_at": "2026-12-31T01:49:23.403Z",
+      "fetched_at": "2027-01-01T01:58:54.514Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2064,66 +2064,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.7,
-          "tmin": 5.1,
-          "precip_prob": 94,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.2,
-          "tmin": 4.7,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 14.5,
+          "tmin": 3.6,
+          "precip_prob": 100,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
           "tmax": 7.9,
-          "tmin": 5,
-          "precip_prob": 4,
+          "tmin": 3.6,
+          "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.8,
-          "tmin": 4.1,
+          "tmax": 8.8,
+          "tmin": 4,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.8,
-          "tmin": 3.6,
+          "tmax": 9.1,
+          "tmin": 3.5,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.8,
-          "tmin": 3.7,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.4,
+          "tmin": 5,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.7,
-          "tmin": 4.6,
-          "precip_prob": 7,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 8,
+          "tmin": 3.5,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 7.8,
-          "tmin": 3.5,
-          "precip_prob": 5,
+          "tmax": 10.2,
+          "tmin": 3.3,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 7.2,
+          "tmin": 3.8,
+          "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -2131,7 +2131,7 @@
     },
     "blam-chiba": {
       "field_id": "blam-chiba",
-      "fetched_at": "2026-12-31T01:49:23.460Z",
+      "fetched_at": "2027-01-01T01:58:54.584Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2140,66 +2140,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.2,
-          "tmin": 4.9,
-          "precip_prob": 94,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.5,
-          "tmin": 4.3,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 14.8,
+          "tmin": 3.1,
+          "precip_prob": 100,
+          "weather_code": 55,
+          "summary": "強霧雨"
         },
         {
           "date": "2027-01-02",
           "tmax": 8,
-          "tmin": 4.5,
-          "precip_prob": 4,
+          "tmin": 2.9,
+          "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
           "tmax": 8,
-          "tmin": 6,
+          "tmin": 4.6,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 10,
-          "tmin": 5.2,
+          "tmax": 10.2,
+          "tmin": 4.8,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 10.1,
-          "tmin": 5.5,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.4,
+          "tmin": 6.1,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.6,
-          "tmin": 5.7,
-          "precip_prob": 7,
+          "tmax": 8.9,
+          "tmin": 4.6,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 10.7,
+          "tmin": 5.1,
+          "precip_prob": 4,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 8.7,
-          "tmin": 4.7,
-          "precip_prob": 5,
+          "date": "2027-01-08",
+          "tmax": 7.8,
+          "tmin": 5.3,
+          "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -2207,9 +2207,9 @@
     },
     "oasis-chiba": {
       "field_id": "oasis-chiba",
-      "fetched_at": "2026-12-31T01:49:23.567Z",
+      "fetched_at": "2027-01-01T01:58:54.684Z",
       "fetch_ok": false,
-      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiYxqNtXDq26hW3hP1D5K\"}",
+      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiasNNnViDwXC7hw3EW56\"}",
       "upcoming_schedule": [
         {
           "date": "2026-08-02",
@@ -2244,66 +2244,66 @@
       ],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.9,
-          "tmin": 5.7,
-          "precip_prob": 94,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 4.8,
-          "precip_prob": 78,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 14.6,
+          "tmin": 4.1,
+          "precip_prob": 100,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.6,
-          "tmin": 5.3,
-          "precip_prob": 4,
+          "tmax": 8.3,
+          "tmin": 3.9,
+          "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 8,
+          "tmax": 8.3,
           "tmin": 6,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 10,
-          "tmin": 5.2,
+          "tmax": 10.2,
+          "tmin": 5.4,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 10.1,
-          "tmin": 5.5,
-          "precip_prob": 0,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 9.4,
+          "tmin": 6.1,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.6,
-          "tmin": 5.7,
-          "precip_prob": 7,
+          "tmax": 8.9,
+          "tmin": 4.6,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 10.7,
+          "tmin": 5.1,
+          "precip_prob": 4,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 8.7,
-          "tmin": 4.7,
-          "precip_prob": 5,
+          "date": "2027-01-08",
+          "tmax": 7.8,
+          "tmin": 5.3,
+          "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -2311,7 +2311,7 @@
     },
     "forests-chiba": {
       "field_id": "forests-chiba",
-      "fetched_at": "2026-12-31T01:49:23.652Z",
+      "fetched_at": "2027-01-01T01:58:54.712Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2320,74 +2320,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 10.3,
-          "tmin": 3.3,
-          "precip_prob": 93,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.7,
-          "tmin": 1.1,
-          "precip_prob": 80,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 15.3,
+          "tmin": 1.6,
+          "precip_prob": 100,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.1,
-          "tmin": -1.2,
+          "tmax": 8.3,
+          "tmin": -1.8,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 8,
-          "tmin": -1.6,
+          "tmax": 7.9,
+          "tmin": 1.2,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.8,
-          "tmin": -2.8,
-          "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 9,
+          "tmin": -2.6,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
           "tmax": 10.2,
-          "tmin": -2.7,
-          "precip_prob": 2,
+          "tmin": -3,
+          "precip_prob": 0,
           "weather_code": 45,
           "summary": "霧"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.4,
-          "tmin": -2.1,
-          "precip_prob": 7,
+          "tmax": 9.7,
+          "tmin": -1.6,
+          "precip_prob": 0,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 7,
-          "tmin": -3.9,
-          "precip_prob": 8,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 9.6,
+          "tmin": -3,
+          "precip_prob": 2,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.8,
+          "tmin": -2.9,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
         }
       ]
     },
     "fab-chiba": {
       "field_id": "fab-chiba",
-      "fetched_at": "2026-12-31T01:49:23.696Z",
+      "fetched_at": "2027-01-01T01:58:54.727Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2396,66 +2396,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 11.2,
-          "tmin": 3.6,
-          "precip_prob": 96,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 14,
-          "tmin": 1,
-          "precip_prob": 82,
-          "weather_code": 63,
-          "summary": "雨"
+          "tmax": 15.3,
+          "tmin": 1.6,
+          "precip_prob": 100,
+          "weather_code": 55,
+          "summary": "強霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 8.3,
-          "tmin": -1.5,
-          "precip_prob": 6,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 8.6,
+          "tmin": -1.3,
+          "precip_prob": 14,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 8.2,
-          "tmin": -0.5,
+          "tmax": 8.1,
+          "tmin": 0.7,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
           "tmax": 9.6,
-          "tmin": -0.7,
+          "tmin": -0.2,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 10.7,
-          "tmin": -0.6,
-          "precip_prob": 2,
+          "tmax": 10.5,
+          "tmin": -0.4,
+          "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.8,
-          "tmin": 0,
-          "precip_prob": 8,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 8.6,
+          "tmin": 0.2,
+          "precip_prob": 10,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 7.2,
-          "tmin": -1.7,
-          "precip_prob": 8,
+          "tmax": 9.5,
+          "tmin": -0.7,
+          "precip_prob": 10,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.9,
+          "tmin": -1.4,
+          "precip_prob": 6,
           "weather_code": 1,
           "summary": "晴"
         }
@@ -2463,7 +2463,7 @@
     },
     "tryst": {
       "field_id": "tryst",
-      "fetched_at": "2026-12-31T01:49:23.715Z",
+      "fetched_at": "2027-01-01T01:58:54.754Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2472,74 +2472,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 11.1,
-          "tmin": 1.8,
-          "precip_prob": 54,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 12.6,
-          "tmin": 0.1,
-          "precip_prob": 47,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 13.4,
+          "tmin": 0.6,
+          "precip_prob": 96,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.8,
-          "tmin": -0.6,
+          "tmax": 8,
+          "tmin": -1.5,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.6,
-          "tmin": -2.2,
+          "tmax": 7.3,
+          "tmin": 0.5,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.5,
-          "tmin": -2.9,
+          "tmax": 8.6,
+          "tmin": -2.3,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 10.1,
-          "tmin": -0.8,
+          "tmax": 9.4,
+          "tmin": -1.5,
           "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.7,
-          "tmin": -2.1,
-          "precip_prob": 10,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 6.3,
+          "tmin": -2,
+          "precip_prob": 8,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -2.8,
-          "precip_prob": 5,
+          "tmax": 8,
+          "tmin": -3.1,
+          "precip_prob": 6,
           "weather_code": 1,
           "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.2,
+          "tmin": -3.1,
+          "precip_prob": 4,
+          "weather_code": 0,
+          "summary": "快晴"
         }
       ]
     },
     "battle-country": {
       "field_id": "battle-country",
-      "fetched_at": "2026-12-31T01:49:23.871Z",
+      "fetched_at": "2027-01-01T01:58:54.883Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2548,74 +2548,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 11.3,
-          "tmin": 1.8,
-          "precip_prob": 54,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 12.6,
-          "tmin": 0.3,
-          "precip_prob": 47,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 13.5,
+          "tmin": 0.8,
+          "precip_prob": 96,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.6,
-          "tmin": -0.3,
+          "tmax": 7.9,
+          "tmin": -1.1,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.6,
-          "tmin": -2.2,
+          "tmax": 7.2,
+          "tmin": -0.4,
           "precip_prob": 0,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.5,
-          "tmin": -2.9,
+          "tmax": 8.6,
+          "tmin": -2.3,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 10.1,
-          "tmin": -0.8,
+          "tmax": 9.4,
+          "tmin": -1.5,
           "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.7,
-          "tmin": -2.1,
-          "precip_prob": 10,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 6.3,
+          "tmin": -2,
+          "precip_prob": 8,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -2.8,
-          "precip_prob": 5,
+          "tmax": 8,
+          "tmin": -3.1,
+          "precip_prob": 6,
           "weather_code": 1,
           "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.2,
+          "tmin": -3.1,
+          "precip_prob": 4,
+          "weather_code": 0,
+          "summary": "快晴"
         }
       ]
     },
     "area-inashiki": {
       "field_id": "area-inashiki",
-      "fetched_at": "2026-12-31T01:49:23.927Z",
+      "fetched_at": "2027-01-01T01:58:54.919Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2624,302 +2624,226 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 10.6,
-          "tmin": 3.3,
-          "precip_prob": 73,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 13.5,
-          "tmin": 0.4,
-          "precip_prob": 49,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 13.1,
+          "tmin": 0.5,
+          "precip_prob": 96,
+          "weather_code": 53,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
+          "tmax": 8.1,
+          "tmin": -2.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 7.5,
+          "tmin": -0.4,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 9,
+          "tmin": -1.8,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9.5,
+          "tmin": -2.1,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 7.3,
+          "tmin": -1.4,
+          "precip_prob": 10,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.2,
+          "tmin": -1.9,
+          "precip_prob": 6,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.1,
+          "tmin": -2,
+          "precip_prob": 4,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "splush-ami": {
+      "field_id": "splush-ami",
+      "fetched_at": "2027-01-01T01:58:55.040Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 12.5,
+          "tmin": 0.8,
+          "precip_prob": 96,
+          "weather_code": 53,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 7.9,
+          "tmin": -0.4,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 7.3,
+          "tmin": 0.9,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 8.4,
+          "tmin": -1.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 9.3,
+          "tmin": -2,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 6.7,
+          "tmin": -1.2,
+          "precip_prob": 10,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.7,
+          "tmin": -2,
+          "precip_prob": 6,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.9,
+          "tmin": -1.8,
+          "precip_prob": 4,
+          "weather_code": 0,
+          "summary": "快晴"
+        }
+      ]
+    },
+    "asylum-ryugasaki": {
+      "field_id": "asylum-ryugasaki",
+      "fetched_at": "2027-01-01T01:58:55.074Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 13.6,
+          "tmin": 0.9,
+          "precip_prob": 96,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 8.4,
+          "tmin": -1.3,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-03",
           "tmax": 7.8,
+          "tmin": 0.6,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 9.1,
           "tmin": -2.2,
           "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-03",
-          "tmax": 7.8,
-          "tmin": -0.7,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.9,
-          "tmin": -2.1,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
           "date": "2027-01-05",
-          "tmax": 9.4,
-          "tmin": -2.1,
+          "tmax": 9.6,
+          "tmin": -2.6,
           "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8,
-          "tmin": -0.8,
-          "precip_prob": 8,
+          "tmax": 7.3,
+          "tmin": -2.4,
+          "precip_prob": 10,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.6,
-          "tmin": -1.9,
-          "precip_prob": 5,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "splush-ami": {
-      "field_id": "splush-ami",
-      "fetched_at": "2026-12-31T01:49:24.052Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 10,
-          "tmin": 2.9,
-          "precip_prob": 73,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 12.4,
-          "tmin": 0.9,
-          "precip_prob": 49,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 7.8,
-          "tmin": 0,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.4,
-          "tmin": -0.5,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 8.3,
-          "tmin": -2.1,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 9.2,
-          "tmin": -2.1,
-          "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 8,
-          "tmin": -1.3,
-          "precip_prob": 8,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -1.7,
-          "precip_prob": 5,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "asylum-ryugasaki": {
-      "field_id": "asylum-ryugasaki",
-      "fetched_at": "2026-12-31T01:49:24.116Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 9.8,
-          "tmin": 2.7,
-          "precip_prob": 73,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 13.6,
-          "tmin": 1.3,
-          "precip_prob": 49,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 8.1,
-          "tmin": -0.7,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 7.8,
-          "tmin": -0.9,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 9,
-          "tmin": -2.8,
-          "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 9.8,
-          "tmin": -3.1,
-          "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 8.6,
-          "tmin": -2.1,
-          "precip_prob": 8,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 6.6,
-          "tmin": -2.5,
-          "precip_prob": 5,
-          "weather_code": 2,
-          "summary": "薄曇"
-        }
-      ]
-    },
-    "capture-sakura": {
-      "field_id": "capture-sakura",
-      "fetched_at": "2026-12-31T01:49:24.217Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 9.2,
-          "tmin": -0.6,
-          "precip_prob": 31,
-          "weather_code": 55,
-          "summary": "強霧雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 12,
-          "tmin": -2.3,
-          "precip_prob": 83,
-          "weather_code": 55,
-          "summary": "強霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 4.4,
-          "tmin": -3.8,
-          "precip_prob": 8,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 3.6,
-          "tmin": -6,
+          "tmax": 8.5,
+          "tmin": -2.4,
           "precip_prob": 6,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
-          "date": "2027-01-04",
-          "tmax": 6.4,
-          "tmin": -4.4,
-          "precip_prob": 8,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 6,
-          "tmin": -3.9,
-          "precip_prob": 31,
-          "weather_code": 85,
-          "summary": "にわか雪"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 4.6,
-          "tmin": -6.3,
-          "precip_prob": 24,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 3.5,
-          "tmin": -6.3,
-          "precip_prob": 14,
+          "date": "2027-01-08",
+          "tmax": 6.2,
+          "tmin": -2.4,
+          "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         }
       ]
     },
-    "heat-tochigi": {
-      "field_id": "heat-tochigi",
-      "fetched_at": "2026-12-31T01:49:24.261Z",
+    "capture-sakura": {
+      "field_id": "capture-sakura",
+      "fetched_at": "2027-01-01T01:58:55.186Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -2928,76 +2852,152 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 9.9,
-          "tmin": 0.2,
-          "precip_prob": 43,
-          "weather_code": 55,
-          "summary": "強霧雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 12.1,
-          "tmin": -1.6,
-          "precip_prob": 79,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 12.9,
+          "tmin": -1.8,
+          "precip_prob": 98,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 4.4,
-          "tmin": -3.1,
-          "precip_prob": 12,
+          "tmax": 5.5,
+          "tmin": -2.2,
+          "precip_prob": 20,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 4.6,
-          "tmin": -3,
-          "precip_prob": 4,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 5.8,
+          "tmin": -4,
+          "precip_prob": 14,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.1,
+          "tmax": 6.1,
+          "tmin": -4.2,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 3.7,
+          "tmin": -3.9,
+          "precip_prob": 41,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 3.6,
+          "tmin": -5.9,
+          "precip_prob": 18,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 4.9,
+          "tmin": -6.9,
+          "precip_prob": 14,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 2.6,
+          "tmin": -4.2,
+          "precip_prob": 5,
+          "weather_code": 71,
+          "summary": "小雪"
+        }
+      ]
+    },
+    "heat-tochigi": {
+      "field_id": "heat-tochigi",
+      "fetched_at": "2027-01-01T01:58:55.224Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
+          "date": "2027-01-01",
+          "tmax": 12.7,
+          "tmin": -1.4,
+          "precip_prob": 98,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-02",
+          "tmax": 3.9,
           "tmin": -3.2,
-          "precip_prob": 2,
+          "precip_prob": 10,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
+          "date": "2027-01-03",
+          "tmax": 4.8,
+          "tmin": -3.5,
+          "precip_prob": 6,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 7,
+          "tmin": -3.8,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
           "date": "2027-01-05",
-          "tmax": 8.8,
-          "tmin": -3.1,
-          "precip_prob": 12,
+          "tmax": 5.5,
+          "tmin": -2.9,
+          "precip_prob": 14,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.7,
-          "tmin": -3.8,
-          "precip_prob": 24,
+          "tmax": 5.2,
+          "tmin": -3.9,
+          "precip_prob": 14,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.1,
+          "tmin": -3.9,
+          "precip_prob": 7,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 4.2,
-          "tmin": -3.5,
-          "precip_prob": 14,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "date": "2027-01-08",
+          "tmax": 3.1,
+          "tmin": -3.6,
+          "precip_prob": 4,
+          "weather_code": 51,
+          "summary": "霧雨"
         }
       ]
     },
     "battle-factory": {
       "field_id": "battle-factory",
-      "fetched_at": "2026-12-31T01:49:24.368Z",
+      "fetched_at": "2027-01-01T01:58:55.346Z",
       "fetch_ok": false,
-      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiYxqNumDxaXCKUwxDjDk\"}",
+      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiasNNKDZA9TcBeHYnacQ\"}",
       "upcoming_schedule": [],
       "recent_cancellations": [],
       "latest_news": null,
@@ -3006,23 +3006,23 @@
       ],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 9.8,
-          "tmin": 0.3,
-          "precip_prob": 39,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 12.5,
-          "tmin": -0.2,
-          "precip_prob": 39,
-          "weather_code": 61,
-          "summary": "小雨"
+          "tmax": 13.4,
+          "tmin": 0.4,
+          "precip_prob": 47,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
+          "tmax": 7.6,
+          "tmin": -2.2,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
           "tmax": 6.6,
           "tmin": -2.1,
           "precip_prob": 2,
@@ -3030,50 +3030,50 @@
           "summary": "晴"
         },
         {
-          "date": "2027-01-03",
-          "tmax": 7,
-          "tmin": -2,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
           "date": "2027-01-04",
-          "tmax": 8.2,
-          "tmin": -3.4,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 8.6,
+          "tmin": -3,
+          "precip_prob": 0,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.1,
-          "tmin": -1.6,
-          "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 8,
+          "tmin": -3.5,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.4,
-          "tmin": -3.3,
+          "tmax": 5.4,
+          "tmin": -3.7,
           "precip_prob": 8,
           "weather_code": 45,
           "summary": "霧"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.1,
-          "tmin": -4,
-          "precip_prob": 5,
+          "tmax": 8.1,
+          "tmin": -3.2,
+          "precip_prob": 6,
           "weather_code": 0,
           "summary": "快晴"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.3,
+          "tmin": -3.4,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "battle-zone-ota": {
       "field_id": "battle-zone-ota",
-      "fetched_at": "2026-12-31T01:49:24.438Z",
+      "fetched_at": "2027-01-01T01:58:55.385Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3082,66 +3082,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8.6,
-          "tmin": 0.3,
-          "precip_prob": 22,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 12,
-          "tmin": -0.6,
-          "precip_prob": 31,
-          "weather_code": 53,
+          "tmax": 13.3,
+          "tmin": 0.2,
+          "precip_prob": 51,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
           "tmax": 7.4,
-          "tmin": -2.6,
-          "precip_prob": 14,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmin": -2.5,
+          "precip_prob": 9,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.2,
-          "tmin": -2.2,
-          "precip_prob": 8,
+          "tmax": 7,
+          "tmin": -1.1,
+          "precip_prob": 4,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.2,
-          "tmin": -2.9,
+          "tmax": 8.1,
+          "tmin": -2.5,
           "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 8.2,
-          "tmin": -3.4,
+          "tmax": 7.9,
+          "tmin": -3.2,
           "precip_prob": 0,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.4,
-          "tmin": -3.3,
-          "precip_prob": 6,
+          "tmax": 5.2,
+          "tmin": -4.1,
+          "precip_prob": 2,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 7.3,
+          "tmin": -3.4,
+          "precip_prob": 1,
           "weather_code": 1,
           "summary": "晴"
         },
         {
-          "date": "2027-01-07",
-          "tmax": 6.4,
-          "tmin": -3.8,
-          "precip_prob": 4,
+          "date": "2027-01-08",
+          "tmax": 5.7,
+          "tmin": -3,
+          "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         }
@@ -3149,7 +3149,7 @@
     },
     "valor-takasaki": {
       "field_id": "valor-takasaki",
-      "fetched_at": "2026-12-31T01:49:24.458Z",
+      "fetched_at": "2027-01-01T01:58:55.472Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3158,76 +3158,76 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.1,
-          "tmin": -0.6,
-          "precip_prob": 16,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 11.1,
-          "tmin": -0.9,
-          "precip_prob": 69,
+          "tmax": 12.5,
+          "tmin": -0.5,
+          "precip_prob": 80,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
           "tmax": 5.7,
-          "tmin": -1.2,
-          "precip_prob": 39,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmin": -2.9,
+          "precip_prob": 49,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.3,
-          "tmin": -1.6,
-          "precip_prob": 24,
-          "weather_code": 71,
-          "summary": "小雪"
+          "tmax": 6.3,
+          "tmin": -1.2,
+          "precip_prob": 37,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.6,
-          "tmin": -2.7,
-          "precip_prob": 2,
+          "tmax": 7.5,
+          "tmin": -2.4,
+          "precip_prob": 0,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.6,
-          "tmin": -2.3,
-          "precip_prob": 2,
-          "weather_code": 0,
-          "summary": "快晴"
+          "tmax": 8.2,
+          "tmin": -2.4,
+          "precip_prob": 8,
+          "weather_code": 45,
+          "summary": "霧"
         },
         {
           "date": "2027-01-06",
-          "tmax": 8.7,
-          "tmin": -2.7,
+          "tmax": 5.2,
+          "tmin": -3.3,
           "precip_prob": 6,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-07",
-          "tmax": 5.2,
-          "tmin": -3.7,
+          "tmax": 9,
+          "tmin": -3,
           "precip_prob": 5,
           "weather_code": 2,
           "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.2,
+          "tmin": -3.7,
+          "precip_prob": 2,
+          "weather_code": 1,
+          "summary": "晴"
         }
       ]
     },
     "hills-maebashi": {
       "field_id": "hills-maebashi",
-      "fetched_at": "2026-12-31T01:49:24.614Z",
+      "fetched_at": "2027-01-01T01:58:55.514Z",
       "fetch_ok": false,
-      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiYxqUenrSrgSMEjTHjF7\"}",
+      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiasNVw7ELxGjhBTZuEYR\"}",
       "upcoming_schedule": [],
       "recent_cancellations": [],
       "latest_news": "2026年7月10日にグラス商品の価格改定が告知されました。また、焚き火台サイドテーブル「DANBO」の商品仕様に関するお詫びとお知らせが2026年6月30日に公開されています。",
@@ -3243,66 +3243,66 @@
       ],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8,
-          "tmin": 0.5,
-          "precip_prob": 35,
-          "weather_code": 55,
-          "summary": "強霧雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 11.5,
-          "tmin": -1,
-          "precip_prob": 89,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 12.9,
+          "tmin": -0.1,
+          "precip_prob": 98,
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-02",
-          "tmax": 6.7,
-          "tmin": -2.4,
-          "precip_prob": 26,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 6.6,
+          "tmin": -2.5,
+          "precip_prob": 31,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 7.2,
-          "tmin": -1.4,
-          "precip_prob": 27,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 6.4,
+          "tmin": -1.5,
+          "precip_prob": 24,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-04",
           "tmax": 7.1,
           "tmin": -2.4,
-          "precip_prob": 5,
+          "precip_prob": 13,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.8,
-          "tmin": -3.1,
-          "precip_prob": 16,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 7,
+          "tmin": -2.5,
+          "precip_prob": 26,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.1,
-          "tmin": -4.1,
-          "precip_prob": 25,
+          "tmax": 4.1,
+          "tmin": -3.8,
+          "precip_prob": 29,
           "weather_code": 1,
           "summary": "晴"
         },
         {
           "date": "2027-01-07",
-          "tmax": 4.6,
-          "tmin": -2.9,
-          "precip_prob": 16,
+          "tmax": 8.4,
+          "tmin": -6.4,
+          "precip_prob": 20,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.3,
+          "tmin": -4.4,
+          "precip_prob": 14,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -3310,7 +3310,7 @@
     },
     "neos-sapporo": {
       "field_id": "neos-sapporo",
-      "fetched_at": "2026-12-31T01:49:24.650Z",
+      "fetched_at": "2027-01-01T01:58:55.617Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3319,74 +3319,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 1.4,
-          "tmin": -13.2,
-          "precip_prob": 100,
-          "weather_code": 75,
-          "summary": "大雪"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 1.5,
-          "tmin": -8.9,
+          "tmax": 0.8,
+          "tmin": -7.7,
           "precip_prob": 100,
-          "weather_code": 75,
-          "summary": "大雪"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": -2.4,
-          "tmin": -8.6,
-          "precip_prob": 96,
-          "weather_code": 86,
-          "summary": "強いにわか雪"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": -3.3,
-          "tmin": -7.8,
-          "precip_prob": 71,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
+          "date": "2027-01-02",
+          "tmax": -3.8,
+          "tmin": -7.9,
+          "precip_prob": 94,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": -3.7,
+          "tmin": -9.1,
+          "precip_prob": 63,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
           "date": "2027-01-04",
-          "tmax": -5.7,
-          "tmin": -14.8,
-          "precip_prob": 35,
+          "tmax": -3.4,
+          "tmin": -14.6,
+          "precip_prob": 6,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": -7.2,
-          "tmin": -15.9,
-          "precip_prob": 18,
+          "tmax": -7.7,
+          "tmin": -19.1,
+          "precip_prob": 15,
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": -5.8,
+          "tmin": -16.4,
+          "precip_prob": 12,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
-          "date": "2027-01-06",
-          "tmax": -7.4,
-          "tmin": -21.3,
-          "precip_prob": 9,
+          "date": "2027-01-07",
+          "tmax": -8.7,
+          "tmin": -18.9,
+          "precip_prob": 21,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-07",
-          "tmax": -3.8,
-          "tmin": -21.3,
-          "precip_prob": 16,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "date": "2027-01-08",
+          "tmax": -7.8,
+          "tmin": -20.7,
+          "precip_prob": 29,
+          "weather_code": 71,
+          "summary": "小雪"
         }
       ]
     },
     "desperado-ebetsu": {
       "field_id": "desperado-ebetsu",
-      "fetched_at": "2026-12-31T01:49:24.791Z",
+      "fetched_at": "2027-01-01T01:58:55.773Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3395,74 +3395,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 0.6,
-          "tmin": -12.9,
-          "precip_prob": 100,
-          "weather_code": 75,
-          "summary": "大雪"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 0.7,
-          "tmin": -9.4,
-          "precip_prob": 98,
-          "weather_code": 75,
-          "summary": "大雪"
+          "tmax": 0.3,
+          "tmin": -7.4,
+          "precip_prob": 100,
+          "weather_code": 85,
+          "summary": "にわか雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": -1.8,
-          "tmin": -9,
-          "precip_prob": 61,
-          "weather_code": 86,
-          "summary": "強いにわか雪"
+          "tmax": -3.8,
+          "tmin": -7.7,
+          "precip_prob": 49,
+          "weather_code": 85,
+          "summary": "にわか雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": -3.4,
-          "tmin": -6.1,
-          "precip_prob": 75,
+          "tmax": -3.8,
+          "tmin": -6.3,
+          "precip_prob": 61,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": -6.1,
-          "tmin": -15,
-          "precip_prob": 45,
+          "tmax": -3.8,
+          "tmin": -14.1,
+          "precip_prob": 20,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": -9.8,
+          "tmin": -18.3,
+          "precip_prob": 2,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": -8.6,
-          "tmin": -17.2,
-          "precip_prob": 8,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": -8.5,
-          "tmin": -21.3,
+          "tmax": -6.7,
+          "tmin": -18,
           "precip_prob": 2,
-          "weather_code": 45,
-          "summary": "霧"
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-07",
-          "tmax": -4.1,
-          "tmin": -21.8,
-          "precip_prob": 12,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "tmax": -8.9,
+          "tmin": -19.4,
+          "precip_prob": 16,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": -8.1,
+          "tmin": -20.3,
+          "precip_prob": 15,
+          "weather_code": 71,
+          "summary": "小雪"
         }
       ]
     },
     "heat-ishikari": {
       "field_id": "heat-ishikari",
-      "fetched_at": "2026-12-31T01:49:24.940Z",
+      "fetched_at": "2027-01-01T01:58:55.781Z",
       "fetch_ok": false,
       "fetch_error": "no events_url or official_url",
       "upcoming_schedule": [],
@@ -3471,66 +3471,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 1.2,
-          "tmin": -11.1,
-          "precip_prob": 100,
-          "weather_code": 73,
-          "summary": "雪"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 1.2,
-          "tmin": -7,
-          "precip_prob": 99,
-          "weather_code": 75,
-          "summary": "大雪"
+          "tmax": 1,
+          "tmin": -5.6,
+          "precip_prob": 100,
+          "weather_code": 85,
+          "summary": "にわか雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": -0.6,
-          "tmin": -6.5,
-          "precip_prob": 95,
-          "weather_code": 86,
-          "summary": "強いにわか雪"
+          "tmax": -2.3,
+          "tmin": -5.8,
+          "precip_prob": 100,
+          "weather_code": 85,
+          "summary": "にわか雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": -2,
-          "tmin": -3.5,
-          "precip_prob": 98,
+          "tmax": -2.4,
+          "tmin": -3.8,
+          "precip_prob": 100,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": -3.3,
-          "tmin": -11.3,
-          "precip_prob": 88,
+          "tmax": -2.7,
+          "tmin": -8.7,
+          "precip_prob": 99,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": -3.5,
+          "tmin": -13.9,
+          "precip_prob": 39,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": -5.8,
-          "tmin": -14.2,
-          "precip_prob": 29,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": -7.1,
-          "tmin": -15.1,
-          "precip_prob": 19,
-          "weather_code": 71,
-          "summary": "小雪"
+          "tmax": -4.2,
+          "tmin": -13.8,
+          "precip_prob": 27,
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-07",
-          "tmax": -2.3,
-          "tmin": -16.7,
-          "precip_prob": 47,
+          "tmax": -7.1,
+          "tmin": -14.8,
+          "precip_prob": 60,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": -6.3,
+          "tmin": -15.6,
+          "precip_prob": 59,
           "weather_code": 85,
           "summary": "にわか雪"
         }
@@ -3538,7 +3538,7 @@
     },
     "agito-aomori": {
       "field_id": "agito-aomori",
-      "fetched_at": "2026-12-31T01:49:24.977Z",
+      "fetched_at": "2027-01-01T01:58:55.830Z",
       "fetch_ok": false,
       "fetch_error": "no events_url or official_url",
       "upcoming_schedule": [],
@@ -3547,66 +3547,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 4.7,
-          "tmin": -4.3,
-          "precip_prob": 98,
-          "weather_code": 73,
-          "summary": "雪"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 4.3,
-          "tmin": -5.9,
+          "tmax": 3.6,
+          "tmin": -5.7,
           "precip_prob": 100,
           "weather_code": 75,
           "summary": "大雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": -4.3,
-          "tmin": -5.9,
+          "tmax": -4.2,
+          "tmin": -5.8,
           "precip_prob": 100,
           "weather_code": 75,
           "summary": "大雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": -1.8,
-          "tmin": -4.3,
+          "tmax": -2.6,
+          "tmin": -4.5,
           "precip_prob": 100,
-          "weather_code": 86,
-          "summary": "強いにわか雪"
+          "weather_code": 75,
+          "summary": "大雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": -1.3,
-          "tmin": -4.3,
-          "precip_prob": 75,
+          "tmax": -0.6,
+          "tmin": -3.7,
+          "precip_prob": 78,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-05",
-          "tmax": -2,
-          "tmin": -4.2,
-          "precip_prob": 63,
+          "tmax": -2.3,
+          "tmin": -4,
+          "precip_prob": 79,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-06",
-          "tmax": -1.7,
-          "tmin": -6.5,
-          "precip_prob": 40,
+          "tmax": -1.5,
+          "tmin": -4.2,
+          "precip_prob": 56,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-07",
-          "tmax": -3,
-          "tmin": -6.9,
-          "precip_prob": 76,
+          "tmax": -1,
+          "tmin": -6.2,
+          "precip_prob": 75,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": -1.3,
+          "tmin": -7.5,
+          "precip_prob": 77,
           "weather_code": 85,
           "summary": "にわか雪"
         }
@@ -3614,7 +3614,7 @@
     },
     "pro-g-morioka": {
       "field_id": "pro-g-morioka",
-      "fetched_at": "2026-12-31T01:49:25.012Z",
+      "fetched_at": "2027-01-01T01:58:55.865Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3623,66 +3623,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": -0.6,
-          "tmin": -7.6,
-          "precip_prob": 12,
-          "weather_code": 71,
-          "summary": "小雪"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 2.9,
+          "tmax": 4.2,
           "tmin": -5.4,
           "precip_prob": 100,
-          "weather_code": 71,
-          "summary": "小雪"
+          "weather_code": 61,
+          "summary": "小雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": -3.2,
-          "tmin": -5.5,
-          "precip_prob": 33,
+          "tmax": -2.8,
+          "tmin": -5.2,
+          "precip_prob": 41,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": -0.7,
-          "tmin": -6.2,
+          "tmax": -1.5,
+          "tmin": -4.5,
           "precip_prob": 29,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "weather_code": 71,
+          "summary": "小雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": 0.8,
-          "tmin": -6.6,
+          "tmax": 1,
+          "tmin": -6.3,
+          "precip_prob": 37,
+          "weather_code": 73,
+          "summary": "雪"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": -0.2,
+          "tmin": -10.2,
           "precip_prob": 33,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": -0.3,
-          "tmin": -13.2,
-          "precip_prob": 31,
-          "weather_code": 71,
-          "summary": "小雪"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": 0.5,
-          "tmin": -15.5,
-          "precip_prob": 37,
+          "tmax": 0.7,
+          "tmin": -11.9,
+          "precip_prob": 22,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-07",
-          "tmax": -1.6,
-          "tmin": -15.9,
-          "precip_prob": 30,
+          "tmax": 0.2,
+          "tmin": -9.7,
+          "precip_prob": 32,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": -0.8,
+          "tmin": -12.9,
+          "precip_prob": 18,
           "weather_code": 2,
           "summary": "薄曇"
         }
@@ -3690,7 +3690,7 @@
     },
     "daytona-sendai": {
       "field_id": "daytona-sendai",
-      "fetched_at": "2026-12-31T01:49:25.020Z",
+      "fetched_at": "2027-01-01T01:58:55.878Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3699,66 +3699,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.9,
-          "tmin": -2.3,
-          "precip_prob": 14,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 8,
-          "tmin": -2.6,
+          "tmax": 9.7,
+          "tmin": -1.9,
           "precip_prob": 100,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": 1.1,
-          "tmin": -2.3,
-          "precip_prob": 96,
+          "tmax": 1.3,
+          "tmin": -2,
+          "precip_prob": 100,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": 1.9,
-          "tmin": -2.1,
-          "precip_prob": 98,
-          "weather_code": 85,
-          "summary": "にわか雪"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 2.3,
-          "tmin": -3.7,
-          "precip_prob": 59,
+          "tmax": 2.1,
+          "tmin": -1.5,
+          "precip_prob": 97,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": 2.3,
-          "tmin": -5.4,
-          "precip_prob": 55,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 0.6,
-          "tmin": -7.4,
-          "precip_prob": 51,
+          "date": "2027-01-04",
+          "tmax": 2.2,
+          "tmin": -3.2,
+          "precip_prob": 63,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
+          "date": "2027-01-05",
+          "tmax": 2,
+          "tmin": -3.5,
+          "precip_prob": 57,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 2.9,
+          "tmin": -6.1,
+          "precip_prob": 37,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
           "date": "2027-01-07",
-          "tmax": 1.1,
-          "tmin": -7.8,
-          "precip_prob": 43,
+          "tmax": 5,
+          "tmin": -7,
+          "precip_prob": 26,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 0.5,
+          "tmin": -5.3,
+          "precip_prob": 8,
           "weather_code": 71,
           "summary": "小雪"
         }
@@ -3766,7 +3766,7 @@
     },
     "seals-sendai": {
       "field_id": "seals-sendai",
-      "fetched_at": "2026-12-31T01:49:25.037Z",
+      "fetched_at": "2027-01-01T01:58:55.921Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3775,66 +3775,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.9,
-          "tmin": -2.3,
-          "precip_prob": 14,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 8,
-          "tmin": -2.6,
+          "tmax": 9.7,
+          "tmin": -1.9,
           "precip_prob": 100,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": 1.1,
-          "tmin": -2.3,
-          "precip_prob": 96,
+          "tmax": 1.3,
+          "tmin": -2,
+          "precip_prob": 100,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": 1.9,
-          "tmin": -2.1,
-          "precip_prob": 98,
-          "weather_code": 85,
-          "summary": "にわか雪"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 2.3,
-          "tmin": -3.7,
-          "precip_prob": 59,
+          "tmax": 2.1,
+          "tmin": -1.5,
+          "precip_prob": 97,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": 2.3,
-          "tmin": -5.4,
-          "precip_prob": 55,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 0.6,
-          "tmin": -7.4,
-          "precip_prob": 51,
+          "date": "2027-01-04",
+          "tmax": 2.2,
+          "tmin": -3.2,
+          "precip_prob": 63,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
+          "date": "2027-01-05",
+          "tmax": 2,
+          "tmin": -3.5,
+          "precip_prob": 57,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 2.9,
+          "tmin": -6.1,
+          "precip_prob": 37,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
           "date": "2027-01-07",
-          "tmax": 1.1,
-          "tmin": -7.8,
-          "precip_prob": 43,
+          "tmax": 5,
+          "tmin": -7,
+          "precip_prob": 26,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 0.5,
+          "tmin": -5.3,
+          "precip_prob": 8,
           "weather_code": 71,
           "summary": "小雪"
         }
@@ -3842,7 +3842,7 @@
     },
     "desert-union-fukushima": {
       "field_id": "desert-union-fukushima",
-      "fetched_at": "2026-12-31T01:49:25.446Z",
+      "fetched_at": "2027-01-01T01:58:56.168Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3851,74 +3851,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 8,
-          "tmin": -5.3,
-          "precip_prob": 27,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 9.1,
-          "tmin": -4.4,
+          "tmax": 10,
+          "tmin": -3.9,
           "precip_prob": 100,
-          "weather_code": 73,
-          "summary": "雪"
+          "weather_code": 71,
+          "summary": "小雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": -0.9,
-          "tmin": -5.4,
+          "tmax": -0.4,
+          "tmin": -4.7,
           "precip_prob": 100,
           "weather_code": 73,
           "summary": "雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": 0.1,
-          "tmin": -2.6,
+          "tmax": -0.9,
+          "tmin": -3.8,
           "precip_prob": 100,
           "weather_code": 73,
           "summary": "雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": 3.1,
-          "tmin": -4.3,
-          "precip_prob": 30,
+          "tmax": 3.4,
+          "tmin": -2.9,
+          "precip_prob": 51,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-05",
-          "tmax": 3.8,
-          "tmin": -5.2,
-          "precip_prob": 41,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 1.3,
+          "tmin": -3.5,
+          "precip_prob": 35,
+          "weather_code": 73,
+          "summary": "雪"
         },
         {
           "date": "2027-01-06",
-          "tmax": 3.2,
-          "tmin": -6.7,
-          "precip_prob": 47,
+          "tmax": 2.2,
+          "tmin": -6.6,
+          "precip_prob": 35,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-07",
-          "tmax": 0.2,
-          "tmin": -6.7,
-          "precip_prob": 38,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 3.6,
+          "tmin": -9.5,
+          "precip_prob": 27,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": -0.7,
+          "tmin": -4.5,
+          "precip_prob": 16,
+          "weather_code": 85,
+          "summary": "にわか雪"
         }
       ]
     },
     "ventura-hokuto": {
       "field_id": "ventura-hokuto",
-      "fetched_at": "2026-12-31T01:49:25.581Z",
+      "fetched_at": "2027-01-01T01:58:56.324Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -3927,150 +3927,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 6.7,
-          "tmin": 0.6,
-          "precip_prob": 55,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 8.2,
-          "tmin": -2,
-          "precip_prob": 89,
+          "tmax": 9.1,
+          "tmin": -2.1,
+          "precip_prob": 100,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
           "tmax": 3.2,
-          "tmin": -2.5,
-          "precip_prob": 18,
-          "weather_code": 1,
-          "summary": "晴"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 6.7,
-          "tmin": -1.6,
-          "precip_prob": 14,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 9.2,
-          "tmin": -2.2,
-          "precip_prob": 2,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
-          "date": "2027-01-05",
-          "tmax": 7.8,
-          "tmin": -0.3,
-          "precip_prob": 4,
-          "weather_code": 45,
-          "summary": "霧"
-        },
-        {
-          "date": "2027-01-06",
-          "tmax": 8,
-          "tmin": -1.5,
-          "precip_prob": 8,
-          "weather_code": 85,
-          "summary": "にわか雪"
-        },
-        {
-          "date": "2027-01-07",
-          "tmax": 7.1,
-          "tmin": -5.5,
-          "precip_prob": 21,
-          "weather_code": 85,
-          "summary": "にわか雪"
-        }
-      ]
-    },
-    "delta-force-fujinomiya": {
-      "field_id": "delta-force-fujinomiya",
-      "fetched_at": "2026-12-31T01:49:25.810Z",
-      "fetch_ok": false,
-      "fetch_error": "fetch failed",
-      "upcoming_schedule": [],
-      "recent_cancellations": [],
-      "latest_news": null,
-      "image_urls": [],
-      "weather": [
-        {
-          "date": "2026-12-31",
-          "tmax": 9.2,
-          "tmin": 4.1,
-          "precip_prob": 88,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
-          "date": "2027-01-01",
-          "tmax": 11.2,
-          "tmin": 0.8,
-          "precip_prob": 63,
-          "weather_code": 53,
-          "summary": "霧雨"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 5.9,
-          "tmin": -0.8,
-          "precip_prob": 37,
+          "tmin": -3.1,
+          "precip_prob": 25,
           "weather_code": 0,
           "summary": "快晴"
         },
         {
           "date": "2027-01-03",
-          "tmax": 8.6,
-          "tmin": -0.4,
-          "precip_prob": 33,
-          "weather_code": 45,
-          "summary": "霧"
+          "tmax": 4.4,
+          "tmin": -1.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 9.6,
-          "tmin": 0,
+          "tmax": 9.4,
+          "tmin": -2.4,
           "precip_prob": 0,
           "weather_code": 45,
           "summary": "霧"
         },
         {
           "date": "2027-01-05",
-          "tmax": 9.7,
-          "tmin": -1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.4,
+          "tmin": -2.1,
+          "precip_prob": 8,
+          "weather_code": 45,
+          "summary": "霧"
         },
         {
           "date": "2027-01-06",
-          "tmax": 9.6,
-          "tmin": -0.4,
-          "precip_prob": 2,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 11.2,
+          "tmin": -2.3,
+          "precip_prob": 16,
+          "weather_code": 45,
+          "summary": "霧"
         },
         {
           "date": "2027-01-07",
-          "tmax": 6.7,
-          "tmin": -0.7,
+          "tmax": 7.2,
+          "tmin": -2.6,
           "precip_prob": 6,
-          "weather_code": 3,
-          "summary": "曇り"
+          "weather_code": 45,
+          "summary": "霧"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.2,
+          "tmin": -5.8,
+          "precip_prob": 10,
+          "weather_code": 45,
+          "summary": "霧"
         }
       ]
     },
-    "bravo-point-takashima": {
-      "field_id": "bravo-point-takashima",
-      "fetched_at": "2026-12-31T01:49:26.061Z",
+    "delta-force-fujinomiya": {
+      "field_id": "delta-force-fujinomiya",
+      "fetched_at": "2027-01-01T01:58:56.477Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4079,24 +4003,92 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 5.4,
-          "tmin": 1.4,
+          "date": "2027-01-01",
+          "tmax": 12.8,
+          "tmin": 1,
           "precip_prob": 100,
-          "weather_code": 61,
-          "summary": "小雨"
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
+          "date": "2027-01-02",
+          "tmax": 5.7,
+          "tmin": -1.4,
+          "precip_prob": 36,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 9.4,
+          "tmin": -1.1,
+          "precip_prob": 33,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-04",
+          "tmax": 9.4,
+          "tmin": 0.4,
+          "precip_prob": 0,
+          "weather_code": 1,
+          "summary": "晴"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 10.2,
+          "tmin": -0.5,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
+        },
+        {
+          "date": "2027-01-06",
+          "tmax": 8.8,
+          "tmin": 0.8,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-07",
+          "tmax": 8.4,
+          "tmin": -1.1,
+          "precip_prob": 3,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6.6,
+          "tmin": 0.4,
+          "precip_prob": 4,
+          "weather_code": 1,
+          "summary": "晴"
+        }
+      ]
+    },
+    "bravo-point-takashima": {
+      "field_id": "bravo-point-takashima",
+      "fetched_at": "2027-01-01T01:58:56.635Z",
+      "fetch_ok": false,
+      "fetch_error": "fetch failed",
+      "upcoming_schedule": [],
+      "recent_cancellations": [],
+      "latest_news": null,
+      "image_urls": [],
+      "weather": [
+        {
           "date": "2027-01-01",
-          "tmax": 5.5,
-          "tmin": -1,
+          "tmax": 5.7,
+          "tmin": -0.4,
           "precip_prob": 100,
           "weather_code": 75,
           "summary": "大雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": 2.4,
+          "tmax": 1.4,
           "tmin": -1.9,
           "precip_prob": 100,
           "weather_code": 75,
@@ -4104,49 +4096,57 @@
         },
         {
           "date": "2027-01-03",
-          "tmax": 1.2,
-          "tmin": -2.2,
+          "tmax": 2.1,
+          "tmin": -0.3,
           "precip_prob": 100,
-          "weather_code": 86,
-          "summary": "強いにわか雪"
+          "weather_code": 73,
+          "summary": "雪"
         },
         {
           "date": "2027-01-04",
-          "tmax": 4.9,
-          "tmin": -3.2,
-          "precip_prob": 53,
-          "weather_code": 71,
-          "summary": "小雪"
+          "tmax": 4.3,
+          "tmin": -3.5,
+          "precip_prob": 61,
+          "weather_code": 73,
+          "summary": "雪"
         },
         {
           "date": "2027-01-05",
-          "tmax": 4,
-          "tmin": -4.8,
-          "precip_prob": 57,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 2.1,
+          "tmin": -3.7,
+          "precip_prob": 76,
+          "weather_code": 85,
+          "summary": "にわか雪"
         },
         {
           "date": "2027-01-06",
-          "tmax": 3.6,
-          "tmin": -5,
-          "precip_prob": 39,
-          "weather_code": 71,
-          "summary": "小雪"
+          "tmax": 4.8,
+          "tmin": -4.8,
+          "precip_prob": 35,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 1.4,
-          "tmin": -5.1,
-          "precip_prob": 71,
-          "weather_code": 73,
-          "summary": "雪"
+          "tmax": 2.6,
+          "tmin": -5.7,
+          "precip_prob": 78,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 0.8,
+          "tmin": -4,
+          "precip_prob": 77,
+          "weather_code": 85,
+          "summary": "にわか雪"
         }
       ]
     },
     "asobiba-osaka": {
       "field_id": "asobiba-osaka",
-      "fetched_at": "2026-12-31T01:49:26.116Z",
+      "fetched_at": "2027-01-01T01:58:56.798Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4155,74 +4155,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.3,
-          "tmin": 3.8,
-          "precip_prob": 100,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 8.9,
-          "tmin": 1.3,
-          "precip_prob": 94,
-          "weather_code": 51,
+          "tmax": 8.5,
+          "tmin": 1.8,
+          "precip_prob": 100,
+          "weather_code": 53,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 6.1,
-          "tmin": 1.4,
-          "precip_prob": 0,
+          "tmax": 6.7,
+          "tmin": 1.7,
+          "precip_prob": 2,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-03",
           "tmax": 6.6,
-          "tmin": 1.4,
+          "tmin": 3,
           "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.5,
+          "tmax": 8.4,
           "tmin": 0.1,
-          "precip_prob": 3,
+          "precip_prob": 4,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
           "date": "2027-01-05",
-          "tmax": 7.8,
-          "tmin": 0.4,
-          "precip_prob": 10,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 8,
+          "tmin": 1.5,
+          "precip_prob": 6,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7,
-          "tmin": -0.1,
-          "precip_prob": 0,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "tmax": 7.3,
+          "tmin": -0.3,
+          "precip_prob": 2,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
+          "tmax": 6.3,
+          "tmin": -0.7,
+          "precip_prob": 8,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
           "tmax": 6.1,
-          "tmin": -2.2,
-          "precip_prob": 4,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmin": -1.9,
+          "precip_prob": 6,
+          "weather_code": 85,
+          "summary": "にわか雪"
         }
       ]
     },
     "headshot-hyogo": {
       "field_id": "headshot-hyogo",
-      "fetched_at": "2026-12-31T01:49:26.300Z",
+      "fetched_at": "2027-01-01T01:58:56.953Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4231,66 +4231,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 6.3,
-          "tmin": 2.7,
-          "precip_prob": 100,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 5,
-          "tmin": -1.7,
-          "precip_prob": 88,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 5.7,
+          "tmin": -1.4,
+          "precip_prob": 100,
+          "weather_code": 73,
+          "summary": "雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": 4,
-          "tmin": -2.4,
-          "precip_prob": 10,
-          "weather_code": 3,
-          "summary": "曇り"
+          "tmax": 4.8,
+          "tmin": -1.9,
+          "precip_prob": 16,
+          "weather_code": 2,
+          "summary": "薄曇"
         },
         {
           "date": "2027-01-03",
-          "tmax": 5.2,
-          "tmin": -2.3,
-          "precip_prob": 8,
-          "weather_code": 3,
-          "summary": "曇り"
-        },
-        {
-          "date": "2027-01-04",
-          "tmax": 7.3,
-          "tmin": -2.9,
+          "tmax": 4.8,
+          "tmin": -1.4,
           "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
+          "date": "2027-01-04",
+          "tmax": 7,
+          "tmin": -3.3,
+          "precip_prob": 0,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
           "date": "2027-01-05",
-          "tmax": 6.4,
-          "tmin": -1.9,
+          "tmax": 6.6,
+          "tmin": -2.3,
           "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 71,
+          "summary": "小雪"
         },
         {
           "date": "2027-01-06",
-          "tmax": 5.4,
-          "tmin": -4.1,
+          "tmax": 6.4,
+          "tmin": -2.6,
           "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 3.6,
-          "tmin": -4.2,
-          "precip_prob": 18,
+          "tmax": 4.5,
+          "tmin": -2.7,
+          "precip_prob": 20,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 3.5,
+          "tmin": -2.6,
+          "precip_prob": 19,
           "weather_code": 85,
           "summary": "にわか雪"
         }
@@ -4298,7 +4298,7 @@
     },
     "madbull-hiroshima": {
       "field_id": "madbull-hiroshima",
-      "fetched_at": "2026-12-31T01:49:26.336Z",
+      "fetched_at": "2027-01-01T01:58:57.080Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4307,66 +4307,66 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 5.8,
-          "tmin": 1.9,
-          "precip_prob": 100,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 5.1,
-          "tmin": -1.9,
-          "precip_prob": 94,
+          "tmax": 5.8,
+          "tmin": -1.4,
+          "precip_prob": 100,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
           "date": "2027-01-02",
-          "tmax": 4.1,
-          "tmin": -1.3,
-          "precip_prob": 88,
-          "weather_code": 71,
-          "summary": "小雪"
+          "tmax": 3.5,
+          "tmin": -1.1,
+          "precip_prob": 97,
+          "weather_code": 73,
+          "summary": "雪"
         },
         {
           "date": "2027-01-03",
-          "tmax": 2.6,
-          "tmin": -1.4,
-          "precip_prob": 67,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "tmax": 2.5,
+          "tmin": -1,
+          "precip_prob": 25,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-04",
-          "tmax": 5.9,
-          "tmin": -2,
+          "tmax": 5,
+          "tmin": -1.3,
+          "precip_prob": 55,
+          "weather_code": 53,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-05",
+          "tmax": 4.2,
+          "tmin": -1.5,
           "precip_prob": 51,
           "weather_code": 71,
           "summary": "小雪"
         },
         {
-          "date": "2027-01-05",
-          "tmax": 4.2,
-          "tmin": -2.1,
-          "precip_prob": 45,
-          "weather_code": 51,
-          "summary": "霧雨"
-        },
-        {
           "date": "2027-01-06",
-          "tmax": 3.3,
-          "tmin": -3.7,
-          "precip_prob": 70,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "tmax": 4.3,
+          "tmin": -3.4,
+          "precip_prob": 54,
+          "weather_code": 71,
+          "summary": "小雪"
         },
         {
           "date": "2027-01-07",
-          "tmax": 2.6,
-          "tmin": -6.3,
-          "precip_prob": 65,
+          "tmax": 1.8,
+          "tmin": -3.1,
+          "precip_prob": 76,
+          "weather_code": 86,
+          "summary": "強いにわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 3.9,
+          "tmin": -5.8,
+          "precip_prob": 34,
           "weather_code": 85,
           "summary": "にわか雪"
         }
@@ -4374,7 +4374,7 @@
     },
     "gunship-okayama": {
       "field_id": "gunship-okayama",
-      "fetched_at": "2026-12-31T01:49:26.368Z",
+      "fetched_at": "2027-01-01T01:58:57.110Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4383,74 +4383,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 5.8,
-          "tmin": 2.1,
-          "precip_prob": 100,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 5,
-          "tmin": -1.3,
-          "precip_prob": 29,
-          "weather_code": 2,
-          "summary": "薄曇"
-        },
-        {
-          "date": "2027-01-02",
-          "tmax": 4.3,
-          "tmin": -1.4,
-          "precip_prob": 2,
-          "weather_code": 71,
-          "summary": "小雪"
-        },
-        {
-          "date": "2027-01-03",
-          "tmax": 4.4,
-          "tmin": -1.7,
-          "precip_prob": 0,
+          "tmax": 5.7,
+          "tmin": -0.8,
+          "precip_prob": 84,
           "weather_code": 3,
           "summary": "曇り"
         },
         {
+          "date": "2027-01-02",
+          "tmax": 4.6,
+          "tmin": -0.9,
+          "precip_prob": 2,
+          "weather_code": 51,
+          "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-03",
+          "tmax": 4.4,
+          "tmin": -1.4,
+          "precip_prob": 0,
+          "weather_code": 2,
+          "summary": "薄曇"
+        },
+        {
           "date": "2027-01-04",
-          "tmax": 8.2,
-          "tmin": -1.6,
-          "precip_prob": 4,
+          "tmax": 7.8,
+          "tmin": -1.5,
+          "precip_prob": 6,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 6.8,
-          "tmin": -0.9,
+          "tmax": 6.9,
+          "tmin": -1.6,
           "precip_prob": 8,
-          "weather_code": 1,
-          "summary": "晴"
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-06",
-          "tmax": 5.8,
-          "tmin": -1.9,
+          "tmax": 6.4,
+          "tmin": -2,
           "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-07",
-          "tmax": 5,
+          "tmax": 4.5,
+          "tmin": -2.7,
+          "precip_prob": 6,
+          "weather_code": 71,
+          "summary": "小雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.5,
           "tmin": -3.3,
-          "precip_prob": 0,
-          "weather_code": 0,
-          "summary": "快晴"
+          "precip_prob": 4,
+          "weather_code": 2,
+          "summary": "薄曇"
         }
       ]
     },
     "hell-fukuoka": {
       "field_id": "hell-fukuoka",
-      "fetched_at": "2026-12-31T01:49:26.445Z",
+      "fetched_at": "2027-01-01T01:58:57.212Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4459,74 +4459,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 9.9,
-          "tmin": 5.9,
-          "precip_prob": 100,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 9.9,
-          "tmin": 1.2,
-          "precip_prob": 96,
-          "weather_code": 53,
+          "tmax": 9.4,
+          "tmin": 0.9,
+          "precip_prob": 100,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7,
-          "tmin": 2.8,
-          "precip_prob": 73,
+          "tmax": 6.4,
+          "tmin": 2.7,
+          "precip_prob": 94,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-03",
-          "tmax": 5.4,
-          "tmin": 2.6,
-          "precip_prob": 55,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 5.8,
+          "tmin": 3.8,
+          "precip_prob": 41,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8,
-          "tmin": 2.1,
-          "precip_prob": 49,
-          "weather_code": 53,
-          "summary": "霧雨"
+          "tmax": 8.6,
+          "tmin": 1.5,
+          "precip_prob": 73,
+          "weather_code": 80,
+          "summary": "にわか雨"
         },
         {
           "date": "2027-01-05",
-          "tmax": 7.4,
+          "tmax": 8,
           "tmin": 2.6,
-          "precip_prob": 27,
+          "precip_prob": 25,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-06",
-          "tmax": 5,
-          "tmin": 1.7,
-          "precip_prob": 63,
+          "tmax": 6.5,
+          "tmin": 1.9,
+          "precip_prob": 43,
           "weather_code": 53,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-07",
-          "tmax": 4.7,
-          "tmin": 0.4,
-          "precip_prob": 38,
-          "weather_code": 51,
+          "tmax": 4,
+          "tmin": 1.1,
+          "precip_prob": 55,
+          "weather_code": 53,
           "summary": "霧雨"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.3,
+          "tmin": -1.5,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
         }
       ]
     },
     "break-fukuoka": {
       "field_id": "break-fukuoka",
-      "fetched_at": "2026-12-31T01:49:26.506Z",
+      "fetched_at": "2027-01-01T01:58:57.275Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4535,74 +4535,74 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 11.3,
-          "tmin": 6.1,
-          "precip_prob": 100,
-          "weather_code": 61,
-          "summary": "小雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 10.7,
-          "tmin": 1.7,
-          "precip_prob": 96,
+          "tmax": 10.3,
+          "tmin": 1.4,
+          "precip_prob": 100,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 7.7,
-          "tmin": 3.5,
-          "precip_prob": 73,
+          "tmax": 7.1,
+          "tmin": 3.4,
+          "precip_prob": 94,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-03",
-          "tmax": 6.5,
-          "tmin": 4.1,
-          "precip_prob": 55,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 6.8,
+          "tmin": 4.6,
+          "precip_prob": 41,
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-04",
-          "tmax": 8.7,
-          "tmin": 3.8,
-          "precip_prob": 49,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 8.9,
+          "tmin": 3.3,
+          "precip_prob": 73,
+          "weather_code": 80,
+          "summary": "にわか雨"
         },
         {
           "date": "2027-01-05",
-          "tmax": 7.8,
-          "tmin": 5.8,
-          "precip_prob": 27,
+          "tmax": 8.1,
+          "tmin": 4.9,
+          "precip_prob": 25,
           "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-06",
-          "tmax": 6.9,
-          "tmin": 3.1,
-          "precip_prob": 63,
+          "tmax": 6.7,
+          "tmin": 3.6,
+          "precip_prob": 43,
           "weather_code": 85,
           "summary": "にわか雪"
         },
         {
           "date": "2027-01-07",
-          "tmax": 4.8,
-          "tmin": 2.8,
-          "precip_prob": 38,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 6.1,
+          "tmin": 2.5,
+          "precip_prob": 55,
+          "weather_code": 85,
+          "summary": "にわか雪"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 5.3,
+          "tmin": 1.4,
+          "precip_prob": 4,
+          "weather_code": 3,
+          "summary": "曇り"
         }
       ]
     },
     "kingcharan-toyota": {
       "field_id": "kingcharan-toyota",
-      "fetched_at": "2026-12-31T01:49:26.576Z",
+      "fetched_at": "2027-01-01T01:58:57.346Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [],
@@ -4611,76 +4611,76 @@
       "image_urls": [],
       "weather": [
         {
-          "date": "2026-12-31",
-          "tmax": 7.5,
-          "tmin": 2.6,
-          "precip_prob": 97,
-          "weather_code": 63,
-          "summary": "雨"
-        },
-        {
           "date": "2027-01-01",
-          "tmax": 8.8,
-          "tmin": 0.7,
-          "precip_prob": 96,
-          "weather_code": 55,
-          "summary": "強霧雨"
+          "tmax": 8.1,
+          "tmin": 0.8,
+          "precip_prob": 100,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-02",
-          "tmax": 6,
-          "tmin": 0.2,
-          "precip_prob": 59,
-          "weather_code": 53,
+          "tmax": 6.2,
+          "tmin": 0.3,
+          "precip_prob": 49,
+          "weather_code": 51,
           "summary": "霧雨"
         },
         {
           "date": "2027-01-03",
-          "tmax": 5.9,
-          "tmin": 1.4,
-          "precip_prob": 39,
-          "weather_code": 85,
-          "summary": "にわか雪"
+          "tmax": 6,
+          "tmin": 0.3,
+          "precip_prob": 50,
+          "weather_code": 51,
+          "summary": "霧雨"
         },
         {
           "date": "2027-01-04",
-          "tmax": 7.7,
-          "tmin": 0.8,
-          "precip_prob": 2,
+          "tmax": 7.8,
+          "tmin": 1.3,
+          "precip_prob": 0,
           "weather_code": 2,
           "summary": "薄曇"
         },
         {
           "date": "2027-01-05",
-          "tmax": 7.3,
-          "tmin": 0.6,
-          "precip_prob": 12,
-          "weather_code": 51,
-          "summary": "霧雨"
+          "tmax": 6.9,
+          "tmin": 0.7,
+          "precip_prob": 10,
+          "weather_code": 1,
+          "summary": "晴"
         },
         {
           "date": "2027-01-06",
-          "tmax": 7.1,
-          "tmin": -0.8,
+          "tmax": 7.3,
+          "tmin": -0.2,
           "precip_prob": 2,
-          "weather_code": 2,
-          "summary": "薄曇"
+          "weather_code": 3,
+          "summary": "曇り"
         },
         {
           "date": "2027-01-07",
-          "tmax": 5.7,
-          "tmin": -2.3,
-          "precip_prob": 4,
-          "weather_code": 1,
-          "summary": "晴"
+          "tmax": 7,
+          "tmin": -1.5,
+          "precip_prob": 6,
+          "weather_code": 3,
+          "summary": "曇り"
+        },
+        {
+          "date": "2027-01-08",
+          "tmax": 6,
+          "tmin": -2.4,
+          "precip_prob": 2,
+          "weather_code": 0,
+          "summary": "快晴"
         }
       ]
     },
     "sabage-paradise": {
       "field_id": "sabage-paradise",
-      "fetched_at": "2026-12-31T01:49:26.623Z",
+      "fetched_at": "2027-01-01T01:58:57.428Z",
       "fetch_ok": false,
-      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiYxqdGDdSntP238gHvyJ\"}",
+      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiasNbN35qt8zWE2fS3a6\"}",
       "upcoming_schedule": [],
       "recent_cancellations": [],
       "latest_news": null,
@@ -4763,7 +4763,7 @@
     },
     "field-194qfxb": {
       "field_id": "field-194qfxb",
-      "fetched_at": "2026-12-31T01:49:26.747Z",
+      "fetched_at": "2027-01-01T01:58:57.539Z",
       "fetch_ok": false,
       "fetch_error": "fetch failed",
       "upcoming_schedule": [
@@ -4808,9 +4808,9 @@
     },
     "heads": {
       "field_id": "heads",
-      "fetched_at": "2026-12-31T01:49:26.797Z",
+      "fetched_at": "2027-01-01T01:58:57.550Z",
       "fetch_ok": false,
-      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiYxqjtL9TJ6Um3Spe6C4\"}",
+      "fetch_error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiasNmBPYoG5rULJRhFj2\"}",
       "upcoming_schedule": [
         {
           "date": "2026-09-20",
